@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import ImageCarousel from '../components/ImageCarousel';
 
 const stats = [
   { value: '70K+', label: 'Radio Listeners Reached' },
@@ -148,6 +149,17 @@ export default function Home() {
             ))}
           </div>
         </div>
+      </section>
+
+      {/* Photo Carousel */}
+      <section>
+        <div className="max-w-6xl mx-auto px-6 pt-10 pb-2">
+          <h2 className="text-2xl font-bold text-brand-dark text-center mb-4">In Action</h2>
+          <p className="text-gray-500 text-center text-sm mb-6 max-w-xl mx-auto">
+            Advocating, speaking, and building community — from Capitol Hill to conference stages.
+          </p>
+        </div>
+        <ImageCarousel />
       </section>
 
       {/* Mission strip */}
