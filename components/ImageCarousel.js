@@ -12,6 +12,11 @@ const slides = [
   { src: '/carousel/c26.jpg', alt: 'Maze Therapeutics learn and grow event' },
   { src: '/carousel/c27.jpg', alt: 'NORD Living Rare Living Stronger forum panel' },
   { src: '/carousel/c28.jpg', alt: 'NephCure Summit four-person panel on stage' },
+  { src: '/carousel/c29.jpg', alt: 'Jorden Albright speaking at NephCure Countdown to a Cure NYC gala' },
+  { src: '/carousel/c30.jpg', alt: 'NephCure Countdown to a Cure NYC gala stage moment' },
+  { src: '/carousel/c31.jpg', alt: 'NephCure Summit panel discussion wide shot' },
+  { src: '/carousel/c32.jpg', alt: 'NephCure Summit panel speaker close shot' },
+  { src: '/carousel/c33.jpg', alt: 'Jorden Albright speaking at conference panel' },
 ];
 
 const INTERVAL = 5000;
