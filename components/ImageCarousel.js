@@ -7,12 +7,10 @@ const slides = [
   { src: '/carousel/c25.jpg', alt: 'Maze Therapeutics panel discussion' },
   { src: '/carousel/c29.jpg', alt: 'Jorden Albright speaking at NephCure Countdown to a Cure NYC gala' },
   { src: '/carousel/c30.jpg', alt: 'NephCure Countdown to a Cure NYC gala stage moment' },
-  { src: '/carousel/c32.jpg', alt: 'NephCure Summit panel speaker' },
-  { src: '/carousel/c33.jpg', alt: 'Jorden Albright speaking at conference panel' },
 ];
 
-// Duration for one full loop (6 slides × 8 s each = 48 s)
-const DURATION = 48;
+// Duration for one full loop (4 slides × ~17 s each = 70 s)
+const DURATION = 70;
 
 export default function ImageCarousel() {
   const [paused, setPaused] = useState(false);
