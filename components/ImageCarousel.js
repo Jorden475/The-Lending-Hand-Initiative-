@@ -3,7 +3,6 @@ import { useState, useEffect, useCallback, useRef } from 'react';
 import Image from 'next/image';
 
 const slides = [
-  { src: '/carousel/c03.jpg', alt: 'Jorden Albright speaking at CBC Foundation event' },
   { src: '/carousel/c06.jpg', alt: 'NephCure Summit panel discussion' },
   { src: '/carousel/c09.jpg', alt: 'Panel at Maze Therapeutics conference' },
   { src: '/carousel/c14.jpg', alt: 'NephCure Summit group photo on stage' },
