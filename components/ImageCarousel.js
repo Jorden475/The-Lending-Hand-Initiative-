@@ -3,18 +3,16 @@ import { useState, useEffect, useCallback, useRef } from 'react';
 import Image from 'next/image';
 
 const slides = [
-  { src: '/carousel/c02.jpg', alt: 'Jorden Albright at NephCure podium in red blazer' },
   { src: '/carousel/c03.jpg', alt: 'Jorden Albright speaking at CBC Foundation event' },
   { src: '/carousel/c06.jpg', alt: 'NephCure Summit panel discussion' },
   { src: '/carousel/c09.jpg', alt: 'Panel at Maze Therapeutics conference' },
-  { src: '/carousel/c10.jpg', alt: 'Albright at NephCure Gala podium' },
-  { src: '/carousel/c13.jpg', alt: 'Large NephCure conference group' },
   { src: '/carousel/c14.jpg', alt: 'NephCure Summit group photo on stage' },
-  { src: '/carousel/c15.jpg', alt: 'NephCure step-and-repeat group photo' },
-  { src: '/carousel/c19.jpg', alt: 'NKF advocacy at Capitol building' },
-  { src: '/carousel/c20.jpg', alt: 'Speaking about kidney disease awareness' },
   { src: '/carousel/c23.jpg', alt: 'NORD Forum conference panel' },
   { src: '/carousel/c24.jpg', alt: 'NephCure Summit panel session' },
+  { src: '/carousel/c25.jpg', alt: 'Maze Therapeutics panel discussion' },
+  { src: '/carousel/c26.jpg', alt: 'Maze Therapeutics learn and grow event' },
+  { src: '/carousel/c27.jpg', alt: 'NORD Living Rare Living Stronger forum panel' },
+  { src: '/carousel/c28.jpg', alt: 'NephCure Summit four-person panel on stage' },
 ];
 
 const INTERVAL = 5000;
