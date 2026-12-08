@@ -97,6 +97,11 @@ const organizationSchema = {
     { '@type': 'Organization', name: 'International Society of Glomerular Disease' },
     { '@type': 'Organization', name: 'National Organization for Rare Disorders (NORD)' },
   ],
+  founder: {
+    '@type': 'Person',
+    '@id': 'https://www.thelendinghandinitiative.org/#founder',
+    name: 'Jorden Albright',
+  },
   award: '2026 Georgia Kidney Champion Award',
 };
 
@@ -104,16 +109,17 @@ const personSchema = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   '@id': 'https://www.thelendinghandinitiative.org/#founder',
-  name: 'Jaime Albright',
-  honorificSuffix: 'MSW',
+  name: 'Jorden Albright',
   jobTitle: 'Founder & Patient Advocate',
   description:
-    'Rare kidney disease patient advocate and social worker with lived expertise in APOL1-mediated kidney disease. Recognized speaker, federal advisory board member, and health equity advocate focused on reaching underserved kidney disease communities.',
+    'Rare kidney disease patient advocate and founder of The Lending Hand Initiative. Lived experience with APOL1-mediated kidney disease. Recognized speaker, federal advisory board member, and health equity advocate focused on reaching underserved kidney disease communities.',
   worksFor: { '@id': 'https://www.thelendinghandinitiative.org/#organization' },
+  founder: { '@id': 'https://www.thelendinghandinitiative.org/#organization' },
   affiliation: [
     { '@type': 'Organization', name: 'The Lending Hand Initiative' },
-    { '@type': 'Organization', name: 'FDA Kidney Health Initiative' },
+    { '@type': 'Organization', name: 'FDA Kidney Health Initiative APOL1 Advisory Council' },
     { '@type': 'Organization', name: 'NephCure Kidney International' },
+    { '@type': 'Organization', name: 'Congressional Black Caucus' },
   ],
   knowsAbout: [
     'APOL1 kidney disease',
