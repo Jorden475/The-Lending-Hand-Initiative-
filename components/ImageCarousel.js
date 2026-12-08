@@ -3,14 +3,16 @@ import { useState } from 'react';
 import Image from 'next/image';
 
 const slides = [
-  { src: '/carousel/c09.jpg', alt: 'Panel at Maze Therapeutics conference' },
   { src: '/carousel/c25.jpg', alt: 'Maze Therapeutics panel discussion' },
   { src: '/carousel/c29.jpg', alt: 'Jorden Albright speaking at NephCure Countdown to a Cure NYC gala' },
-  { src: '/carousel/c30.jpg', alt: 'NephCure Countdown to a Cure NYC gala stage moment' },
+  { src: '/carousel/c40.jpg', alt: 'Panel discussion at conference' },
+  { src: '/carousel/c41.jpg', alt: 'Community health event audience' },
+  { src: '/carousel/c42.jpg', alt: 'Advocacy meeting at the Capitol' },
+  { src: '/carousel/c43.jpg', alt: 'NephCure gala networking' },
 ];
 
-// Duration for one full loop (4 slides × ~17 s each = 70 s)
-const DURATION = 70;
+// Duration for one full loop (6 slides × ~17 s each = 100 s)
+const DURATION = 100;
 
 export default function ImageCarousel() {
   const [paused, setPaused] = useState(false);
@@ -33,13 +35,14 @@ export default function ImageCarousel() {
 
       <div
         className="relative overflow-hidden bg-black select-none"
-        style={{ width: '100%', aspectRatio: '16/9' }}
+        style={{ width: '100%', height: '420px' }}
         onMouseEnter={() => setPaused(true)}
         onMouseLeave={() => setPaused(false)}
       >
         {/* Scrolling track — original slides + clone set for seamless loop */}
         <div
           className={`absolute inset-y-0 left-0 flex marquee-track${paused ? ' paused' : ''}`}
+          style={{ width: `${[...slides, ...slides].length * 100}vw` }}
         >
           {[...slides, ...slides].map((slide, i) => (
             <div
