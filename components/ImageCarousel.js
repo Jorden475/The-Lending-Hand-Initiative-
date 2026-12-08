@@ -34,25 +34,25 @@ export default function ImageCarousel() {
 
       <div
         className="relative overflow-hidden bg-black select-none"
-        style={{ width: '100%' }}
+        style={{ width: '100%', height: '480px' }}
         onMouseEnter={() => setPaused(true)}
         onMouseLeave={() => setPaused(false)}
       >
         {/* Scrolling track — original slides + clone set for seamless loop */}
         <div
-          className={`flex marquee-track${paused ? ' paused' : ''}`}
+          className={`absolute inset-y-0 left-0 flex marquee-track${paused ? ' paused' : ''}`}
           style={{ width: `${[...slides, ...slides].length * 100}vw` }}
         >
           {[...slides, ...slides].map((slide, i) => (
             <div
               key={i}
-              style={{ width: '100vw', flexShrink: 0 }}
+              style={{ width: '100vw', flexShrink: 0, height: '480px', position: 'relative', overflow: 'hidden' }}
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={slide.src}
                 alt={slide.alt}
-                style={{ width: '100%', height: 'auto', display: 'block' }}
+                style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center top', display: 'block' }}
               />
             </div>
           ))}
