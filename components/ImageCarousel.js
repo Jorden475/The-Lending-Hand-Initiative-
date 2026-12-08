@@ -4,14 +4,15 @@ import Image from 'next/image';
 
 const slides = [
   { src: '/carousel/c29.jpg', alt: 'Jorden Albright speaking at NephCure gala' },
+  { src: '/carousel/c39.jpg', alt: 'ALCF group photo on stage' },
   { src: '/carousel/c40.jpg', alt: 'Panel discussion at conference' },
   { src: '/carousel/c41.jpg', alt: 'Community health event audience' },
   { src: '/carousel/c42.jpg', alt: 'Advocacy meeting at the Capitol' },
   { src: '/carousel/c43.jpg', alt: 'NephCure gala networking' },
 ];
 
-// Duration for one full loop (5 slides × ~18 s each = 90 s)
-const DURATION = 90;
+// Duration for one full loop (6 slides × ~18 s each = 108 s)
+const DURATION = 108;
 
 export default function ImageCarousel() {
   const [paused, setPaused] = useState(false);
