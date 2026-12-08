@@ -34,32 +34,32 @@ export default function ImageCarousel() {
 
       <div
         className="relative overflow-hidden bg-black select-none"
-        style={{ width: '100%', height: '520px' }}
+        style={{ width: '100%' }}
         onMouseEnter={() => setPaused(true)}
         onMouseLeave={() => setPaused(false)}
       >
         {/* Scrolling track — original slides + clone set for seamless loop */}
         <div
-          className={`absolute inset-y-0 left-0 flex marquee-track${paused ? ' paused' : ''}`}
+          className={`flex marquee-track${paused ? ' paused' : ''}`}
           style={{ width: `${[...slides, ...slides].length * 100}vw` }}
         >
           {[...slides, ...slides].map((slide, i) => (
             <div
               key={i}
-              style={{ width: '100vw', flexShrink: 0, display: 'flex', alignItems: 'center', justifyContent: 'center' }}
+              style={{ width: '100vw', flexShrink: 0 }}
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={slide.src}
                 alt={slide.alt}
-                style={{ maxWidth: '100%', maxHeight: '520px', width: 'auto', height: 'auto' }}
+                style={{ width: '100%', height: 'auto', display: 'block' }}
               />
             </div>
           ))}
         </div>
 
         {/* Bottom gradient */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent pointer-events-none" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent pointer-events-none" />
 
         {/* Hover hint */}
         {paused && (
