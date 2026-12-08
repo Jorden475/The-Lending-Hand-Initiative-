@@ -1,3 +1,13 @@
+const localVideos = [
+  {
+    src: '/videos/warnock.mp4',
+    title: 'Senator Raphael Warnock Thanks Jorden Albright',
+    speakers: 'Senator Raphael Warnock & Jorden Albright',
+    tag: 'Recognition',
+    portrait: true,
+  },
+];
+
 const videos = [
   {
     id: 'yoJGuLsNSIw',
@@ -60,6 +70,32 @@ export default function Media() {
 
       {/* Video grid */}
       <section className="py-20 max-w-6xl mx-auto px-6">
+        {/* Local videos (portrait) */}
+        {localVideos.map(({ src, title, speakers, tag }) => (
+          <div key={src} className="mb-10 rounded-2xl overflow-hidden border border-gray-100 hover:shadow-lg transition-all flex flex-col md:flex-row">
+            <div className="md:w-64 flex-shrink-0 bg-black flex items-center justify-center">
+              <video
+                src={src}
+                controls
+                playsInline
+                className="w-full max-h-96 md:max-h-full object-contain"
+              />
+            </div>
+            <div className="p-6 flex flex-col justify-center">
+              <span className="inline-block bg-brand-light text-brand-dark text-xs font-semibold px-3 py-1 rounded-full mb-3 self-start">
+                {tag}
+              </span>
+              <h3 className="font-bold text-brand-dark text-lg leading-snug mb-2">{title}</h3>
+              <p className="text-sm text-gray-500 flex items-center gap-1.5">
+                <svg className="w-4 h-4 text-brand-mid flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                </svg>
+                {speakers}
+              </p>
+            </div>
+          </div>
+        ))}
+
         <div className="grid md:grid-cols-2 gap-10">
           {videos.map(({ id, title, speakers, tag }) => (
             <div key={id} className="group rounded-2xl overflow-hidden border border-gray-100 hover:shadow-lg transition-all">
