@@ -2,16 +2,15 @@
 import { useState } from 'react';
 
 const slides = [
-  { src: '/carousel/c29.jpg', alt: 'Jorden Albright speaking at NephCure gala', pos: 'center 30%' },
-  { src: '/carousel/c39.jpg', alt: 'ALCF group photo on stage',                  pos: 'center 40%' },
+  { src: '/carousel/c29.jpg', alt: 'Jorden Albright speaking at NephCure gala', pos: 'center 60%' },
   { src: '/carousel/c40.jpg', alt: 'Panel discussion at conference',              pos: 'center 35%' },
   { src: '/carousel/c41.jpg', alt: 'Community health event audience',             pos: 'center 40%' },
   { src: '/carousel/c42.jpg', alt: 'Advocacy meeting at the Capitol',             pos: 'center 30%' },
   { src: '/carousel/c43.jpg', alt: 'NephCure gala networking',                   pos: 'center 30%' },
 ];
 
-// Duration for one full loop (6 slides × ~18 s each = 108 s)
-const DURATION = 108;
+// Duration for one full loop (5 slides × ~18 s each = 90 s)
+const DURATION = 90;
 
 export default function ImageCarousel() {
   const [paused, setPaused] = useState(false);
@@ -34,7 +33,7 @@ export default function ImageCarousel() {
 
       <div
         className="relative overflow-hidden bg-black select-none"
-        style={{ width: '100%', height: '380px' }}
+        style={{ width: '100%', height: '440px' }}
         onMouseEnter={() => setPaused(true)}
         onMouseLeave={() => setPaused(false)}
       >
@@ -46,7 +45,7 @@ export default function ImageCarousel() {
           {[...slides, ...slides].map((slide, i) => (
             <div
               key={i}
-              style={{ width: '100vw', flexShrink: 0, height: '380px', position: 'relative', overflow: 'hidden' }}
+              style={{ width: '100vw', flexShrink: 0, height: '440px', position: 'relative', overflow: 'hidden' }}
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
