@@ -1,6 +1,5 @@
 'use client';
 import { useState } from 'react';
-import Image from 'next/image';
 
 const slides = [
   { src: '/carousel/c29.jpg', alt: 'Jorden Albright speaking at NephCure gala' },
@@ -47,15 +46,13 @@ export default function ImageCarousel() {
           {[...slides, ...slides].map((slide, i) => (
             <div
               key={i}
-              style={{ width: '100vw', flexShrink: 0, position: 'relative' }}
+              style={{ width: '100vw', flexShrink: 0, display: 'flex', alignItems: 'center', justifyContent: 'center' }}
             >
-              <Image
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
                 src={slide.src}
                 alt={slide.alt}
-                fill
-                sizes="100vw"
-                className="object-contain"
-                priority={i === 0}
+                style={{ maxWidth: '100%', maxHeight: '520px', width: 'auto', height: 'auto' }}
               />
             </div>
           ))}
