@@ -3,16 +3,15 @@ import { useState } from 'react';
 import Image from 'next/image';
 
 const slides = [
-  { src: '/carousel/c25.jpg', alt: 'Maze Therapeutics panel discussion' },
-  { src: '/carousel/c29.jpg', alt: 'Jorden Albright speaking at NephCure Countdown to a Cure NYC gala' },
-  { src: '/carousel/c40.jpg', alt: 'Panel discussion at conference' },
-  { src: '/carousel/c41.jpg', alt: 'Community health event audience' },
-  { src: '/carousel/c42.jpg', alt: 'Advocacy meeting at the Capitol' },
-  { src: '/carousel/c43.jpg', alt: 'NephCure gala networking' },
+  { src: '/carousel/c25.jpg', alt: 'Maze Therapeutics panel discussion', pos: 'center top' },
+  { src: '/carousel/c29.jpg', alt: 'Jorden Albright speaking at NephCure gala', pos: 'center top' },
+  { src: '/carousel/c41.jpg', alt: 'Community health event audience', pos: 'center center' },
+  { src: '/carousel/c42.jpg', alt: 'Advocacy meeting at the Capitol', pos: 'center top' },
+  { src: '/carousel/c43.jpg', alt: 'NephCure gala networking', pos: 'center top' },
 ];
 
-// Duration for one full loop (6 slides × ~17 s each = 100 s)
-const DURATION = 100;
+// Duration for one full loop (5 slides × ~18 s each = 90 s)
+const DURATION = 90;
 
 export default function ImageCarousel() {
   const [paused, setPaused] = useState(false);
@@ -35,7 +34,7 @@ export default function ImageCarousel() {
 
       <div
         className="relative overflow-hidden bg-black select-none"
-        style={{ width: '100%', height: '420px' }}
+        style={{ width: '100%', height: '520px' }}
         onMouseEnter={() => setPaused(true)}
         onMouseLeave={() => setPaused(false)}
       >
@@ -55,6 +54,7 @@ export default function ImageCarousel() {
                 fill
                 sizes="100vw"
                 className="object-cover"
+                style={{ objectPosition: slide.pos }}
                 priority={i === 0}
               />
             </div>
